@@ -1,0 +1,17 @@
+{
+  "name": "Maslaha Go – مصلحة جو",
+  "short_name": "مصلحة جو",
+  "description": "أرخص وأسرع طريق لمصلحتك الحكومية في القاهرة",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#fbf3e0",
+  "theme_color": "#7a2e1f",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
